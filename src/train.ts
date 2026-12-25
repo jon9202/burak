@@ -9,3 +9,19 @@ function getSquareNumbers(arr: number[]): { number: number; square: number }[] {
 }
 const arr: number[] = [4, 5, 6, 7, 8];
 console.log(getSquareNumbers(arr));
+
+
+// function countVowels (word: string): number {
+//   const vowels = ["a", "e", "i", "o", "u"];
+//   const words = word.split("");
+//   let count = 0;
+//   for ( let i = 0; i < words.length; i++) {
+//     if (vowels.includes(words[i])){
+//       count++
+//     }
+//   }
+//   return count;
+// }
+
+
+// console.log(countVowels("Hello Steve")); 
