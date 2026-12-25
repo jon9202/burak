@@ -1,14 +1,27 @@
-function getSquareNumbers(arr: number[]): { number: number; square: number }[] {
-    return arr.map((number) => {
-        return {
-            number: number,
-            square: number * 2
-        };
-    });
+function palindromCheck(x: String) {
+    const newWord = x.split("").reverse().join("");
 
+    if (x === newWord) {
+        return true;
+    } else {
+        return false;
+    }
 }
-const arr: number[] = [4, 5, 6, 7, 8];
-console.log(getSquareNumbers(arr));
+
+console.log(palindromCheck("non"));
+console.log(palindromCheck("choy"));
+
+// function getSquareNumbers(arr: number[]): { number: number; square: number }[] {
+//     return arr.map((number) => {
+//         return {
+//             number: number,
+//             square: number * 2
+//         };
+//     });
+
+// }
+// const arr: number[] = [4, 5, 6, 7, 8];
+// console.log(getSquareNumbers(arr));
 
 
 // function countVowels (word: string): number {
