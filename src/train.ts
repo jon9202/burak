@@ -1,15 +1,27 @@
-function palindromCheck(x: String) {
-    const newWord = x.split("").reverse().join("");
+/*
+ * Project Standards:
+ * - Logging standards
+ * - Naming standards:
+ *      function, method, variable => CAMEL
+ *      class => PASCAL
+ *      folder => KEBAB
+ *      CSS => SNAKE
+ * - Error handling
+ */
 
-    if (x === newWord) {
-        return true;
-    } else {
-        return false;
-    }
-}
 
-console.log(palindromCheck("non"));
-console.log(palindromCheck("choy"));
+// function palindromCheck(x: String) {
+//     const newWord = x.split("").reverse().join("");
+
+//     if (x === newWord) {
+//         return true;
+//     } else {
+//         return false;
+//     }
+// }
+
+// console.log(palindromCheck("non"));
+// console.log(palindromCheck("choy"));
 
 // function getSquareNumbers(arr: number[]): { number: number; square: number }[] {
 //     return arr.map((number) => {
