@@ -13,7 +13,7 @@ routerAdmin
 
 routerAdmin
     .get("/signup", restaurantController.getSignup)
-    .post("/signup", restaurantController.processSisgnup);
+    .post("/signup", restaurantController.processSignup);
 
 /** Product */
 
