@@ -1,3 +1,14 @@
+function calculateSumOfNumbers(numbers: any[]): number {
+    const sum = numbers.reduce((total, number) => {
+        if (typeof number === "number") {
+            return total + number;
+        }
+        return total;
+    }, 0)
+    return sum;
+}
+
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
 /*
  * Project Standards:
  * - Logging standards
