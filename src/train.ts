@@ -1,8 +1,14 @@
-function objectToArray(a: object): [string, number][] {
-    return Object.entries(a);
-}
+/*
+Traditional FD => BSSR => EJS
+Modern Fd => SPA => REACT
+*/
 
-console.log(objectToArray({ a: 10, b: 20 }));
+
+// function objectToArray(a: object): [string, number][] {
+//     return Object.entries(a);
+// }
+
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 
 // function calculateSumOfNumbers(numbers: any[]): number {
